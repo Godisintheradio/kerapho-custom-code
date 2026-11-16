@@ -1,0 +1,42 @@
+/* Kerapho — Label Price v1.0.0. Scoped to added promotion blocks. */
+.kbf-display {
+  display: block;
+  margin: 18px 0 24px;
+  font-family: inherit;
+  line-height: 1.5;
+}
+.kbf-display .kbf-badge {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 5px 8px;
+  border-radius: 3px;
+  background: #171717;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 600;
+}
+/* Package/main price and square-metre price share size and weight. */
+.kbf-display .kbf-price,
+.kbf-display .kbf-unit-price {
+  display: block;
+  color: #b42332;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.kbf-display .kbf-unit-price {
+  margin-top: 5px;
+}
+.kbf-display .kbf-note,
+.kbf-display .kbf-message {
+  display: block;
+  margin-top: 8px;
+  color: #737373;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.kbf-display .kbf-badge {
+  letter-spacing: .02em;
+}
+.kbf-display--card { margin: 14px 0 20px 10px; }
