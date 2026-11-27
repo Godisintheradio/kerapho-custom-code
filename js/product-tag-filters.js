@@ -1,7 +1,7 @@
-/* Kerapho — compact checkbox tag filters, v1.6.0. Uses native tag blocks; no network requests. */
+/* Kerapho — compact checkbox tag filters, v1.6.1. Uses native tag blocks; no network requests. */
 (function () {
   "use strict";
-  const VERSION = "1.6.0";
+  const VERSION = "1.6.1";
   if (window.KeraphoTagFilters?.version === VERSION) {
     window.KeraphoTagFilters.refresh();
     return;
@@ -15,7 +15,7 @@
     ["Installazione lavabo", ["Lavabi da Appoggio", "Lavabi Freestanding", "Freestanding"]],
     ["Installazione mobile", ["Mobili a Terra", "Mobili Sospesi"]],
     ["Sanitari", ["Sanitari a Terra", "WC Filoparete", "WC Sospesi", "WC Traslato"]],
-    ["Rubinetteria", ["Miscelatori per Docce", "Miscelatori per Vasche"]],
+    ["Rubinetteria", ["Miscelatori per Docce", "Miscelatori per Vasche", "Miscelatori per Lavabi", "Miscelatori per Bidet", "Soffioni Doccia"]],
     ["Colori", []], ["Misure", []], ["Altri filtri", []]
   ];
   const mapping = new Map();
